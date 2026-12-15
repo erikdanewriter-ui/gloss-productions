@@ -1,0 +1,1514 @@
+{
+ "tmw": {
+  "hl": [
+   [
+    "tmw/found/hl-1",
+    "Highlight cover \u00b7 Cast"
+   ],
+   [
+    "tmw/found/hl-2",
+    "Highlight cover \u00b7 Edinburgh"
+   ],
+   [
+    "tmw/found/hl-3",
+    "Highlight cover \u00b7 Story"
+   ],
+   [
+    "tmw/found/hl-4",
+    "Highlight cover \u00b7 The ER"
+   ],
+   [
+    "tmw/found/hl-5",
+    "Highlight cover \u00b7 Updates"
+   ]
+  ],
+  "tpl": [
+   [
+    "tmw/found/tpl-1",
+    "Announcement template"
+   ],
+   [
+    "tmw/found/tpl-2",
+    "Character card template"
+   ],
+   [
+    "tmw/found/tpl-3",
+    "Countdown template"
+   ],
+   [
+    "tmw/found/tpl-4",
+    "Quote card template"
+   ]
+  ],
+  "posts": [
+   [
+    "tmw/tease/post-1",
+    "Teaser post \u00b7 A flawless record"
+   ],
+   [
+    "tmw/tease/post-2",
+    "Teaser post \u00b7 A killer on the rise"
+   ],
+   [
+    "tmw/tease/post-3",
+    "Teaser post \u00b7 A personal obsession"
+   ],
+   [
+    "tmw/tease/post-4",
+    "Teaser post \u00b7 An inevitable clash"
+   ]
+  ],
+  "iw": [
+   [
+    "tmw/tease/iw-1",
+    "Marcus Kelleher private-view invitation"
+   ],
+   [
+    "tmw/tease/iw-2",
+    "St Cuthbert\u2019s Infirmary staff ID badge for Dr Joseph McLaughlin"
+   ],
+   [
+    "tmw/tease/iw-3",
+    "Missing-person appeal poster for Chloe Burns"
+   ]
+  ],
+  "reveal": [
+   [
+    "tmw/reveal/r-0",
+    "Website \u00b7 The world of the film"
+   ],
+   [
+    "tmw/reveal/r-4",
+    "Website \u00b7 Edinburgh"
+   ],
+   [
+    "tmw/reveal/r-5",
+    "Website \u00b7 Principal cast"
+   ]
+  ],
+  "deck": [
+   [
+    "tmw/deck/01",
+    "Slide 01"
+   ],
+   [
+    "tmw/deck/02",
+    "Slide 02"
+   ],
+   [
+    "tmw/deck/03",
+    "Slide 03"
+   ],
+   [
+    "tmw/deck/04",
+    "Slide 04"
+   ],
+   [
+    "tmw/deck/05",
+    "Slide 05"
+   ],
+   [
+    "tmw/deck/06",
+    "Slide 06"
+   ],
+   [
+    "tmw/deck/07",
+    "Slide 07"
+   ],
+   [
+    "tmw/deck/08",
+    "Slide 08"
+   ],
+   [
+    "tmw/deck/09",
+    "Slide 09"
+   ],
+   [
+    "tmw/deck/10",
+    "Slide 10"
+   ],
+   [
+    "tmw/deck/11",
+    "Slide 11"
+   ],
+   [
+    "tmw/deck/12",
+    "Slide 12"
+   ],
+   [
+    "tmw/deck/13",
+    "Slide 13"
+   ],
+   [
+    "tmw/deck/14",
+    "Slide 14"
+   ],
+   [
+    "tmw/deck/17",
+    "Slide 17"
+   ],
+   [
+    "tmw/deck/18",
+    "Slide 18"
+   ]
+  ],
+  "epk": [
+   [
+    "tmw/epk/01",
+    "Press kit \u00b7 Page 01"
+   ],
+   [
+    "tmw/epk/02",
+    "Press kit \u00b7 Page 02"
+   ],
+   [
+    "tmw/epk/03",
+    "Press kit \u00b7 Page 03"
+   ],
+   [
+    "tmw/epk/04",
+    "Press kit \u00b7 Page 04"
+   ],
+   [
+    "tmw/epk/05",
+    "Press kit \u00b7 Page 05"
+   ],
+   [
+    "tmw/epk/06",
+    "Press kit \u00b7 Page 06"
+   ],
+   [
+    "tmw/epk/07",
+    "Press kit \u00b7 Page 07"
+   ],
+   [
+    "tmw/epk/08",
+    "Press kit \u00b7 Page 08"
+   ],
+   [
+    "tmw/epk/09",
+    "Press kit \u00b7 Page 09"
+   ],
+   [
+    "tmw/epk/10",
+    "Press kit \u00b7 Page 10"
+   ]
+  ],
+  "ds": [
+   [
+    "tmw/ds/s01.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "tmw/ds/s02.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "tmw/ds/s03.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "tmw/ds/s04.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "tmw/ds/s05.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "tmw/ds/s06.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "tmw/ds/s07.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "tmw/ds/s08.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "tmw/ds/s09.webp",
+    [
+     1400,
+     613
+    ]
+   ]
+  ],
+  "ground": "#0A0B09",
+  "wm_size": [
+   583,
+   241
+  ]
+ },
+ "tem": {
+  "hl": [
+   [
+    "tem/found/hl-1",
+    "Highlight cover \u00b7 Cast"
+   ],
+   [
+    "tem/found/hl-2",
+    "Highlight cover \u00b7 Mission Ridge"
+   ],
+   [
+    "tem/found/hl-3",
+    "Highlight cover \u00b7 Story"
+   ],
+   [
+    "tem/found/hl-4",
+    "Highlight cover \u00b7 The Ranch"
+   ],
+   [
+    "tem/found/hl-5",
+    "Highlight cover \u00b7 Updates"
+   ]
+  ],
+  "tpl": [
+   [
+    "tem/found/tpl-1",
+    "Announcement template"
+   ],
+   [
+    "tem/found/tpl-2",
+    "Character card template"
+   ],
+   [
+    "tem/found/tpl-3",
+    "Countdown template"
+   ],
+   [
+    "tem/found/tpl-4",
+    "Quote card template"
+   ]
+  ],
+  "posts": [
+   [
+    "tem/tease/post-1",
+    "Teaser post \u00b7 Mission Ridge"
+   ],
+   [
+    "tem/tease/post-2",
+    "Teaser post \u00b7 The elixir"
+   ],
+   [
+    "tem/tease/post-3",
+    "Teaser post \u00b7 The price"
+   ],
+   [
+    "tem/tease/post-4",
+    "Teaser post \u00b7 The setting"
+   ]
+  ],
+  "iw": [
+   [
+    "tem/tease/iw-1",
+    "Cole's Miraculous Elixir bottle label"
+   ],
+   [
+    "tem/tease/iw-2",
+    "Pinkerton wanted poster for Elliot Cole"
+   ],
+   [
+    "tem/tease/iw-3",
+    "Medicine-show handbill"
+   ]
+  ],
+  "reveal": [
+   [
+    "tem/reveal/r-0",
+    "Website \u00b7 The world of the film"
+   ],
+   [
+    "tem/reveal/r-3",
+    "Website \u00b7 The ranch"
+   ],
+   [
+    "tem/reveal/r-5",
+    "Website \u00b7 Principal cast"
+   ]
+  ],
+  "deck": [
+   [
+    "tem/deck/01",
+    "Slide 01"
+   ],
+   [
+    "tem/deck/02",
+    "Slide 02"
+   ],
+   [
+    "tem/deck/03",
+    "Slide 03"
+   ],
+   [
+    "tem/deck/04",
+    "Slide 04"
+   ],
+   [
+    "tem/deck/05",
+    "Slide 05"
+   ],
+   [
+    "tem/deck/06",
+    "Slide 06"
+   ],
+   [
+    "tem/deck/07",
+    "Slide 07"
+   ],
+   [
+    "tem/deck/08",
+    "Slide 08"
+   ],
+   [
+    "tem/deck/09",
+    "Slide 09"
+   ],
+   [
+    "tem/deck/10",
+    "Slide 10"
+   ],
+   [
+    "tem/deck/11",
+    "Slide 11"
+   ],
+   [
+    "tem/deck/12",
+    "Slide 12"
+   ],
+   [
+    "tem/deck/13",
+    "Slide 13"
+   ],
+   [
+    "tem/deck/14",
+    "Slide 14"
+   ],
+   [
+    "tem/deck/15",
+    "Slide 15"
+   ],
+   [
+    "tem/deck/17",
+    "Slide 17"
+   ],
+   [
+    "tem/deck/18",
+    "Slide 18"
+   ],
+   [
+    "tem/deck/19",
+    "Slide 19"
+   ]
+  ],
+  "epk": [
+   [
+    "tem/epk/01",
+    "Press kit \u00b7 Page 01"
+   ],
+   [
+    "tem/epk/02",
+    "Press kit \u00b7 Page 02"
+   ],
+   [
+    "tem/epk/03",
+    "Press kit \u00b7 Page 03"
+   ],
+   [
+    "tem/epk/04",
+    "Press kit \u00b7 Page 04"
+   ],
+   [
+    "tem/epk/05",
+    "Press kit \u00b7 Page 05"
+   ],
+   [
+    "tem/epk/06",
+    "Press kit \u00b7 Page 06"
+   ],
+   [
+    "tem/epk/07",
+    "Press kit \u00b7 Page 07"
+   ],
+   [
+    "tem/epk/08",
+    "Press kit \u00b7 Page 08"
+   ],
+   [
+    "tem/epk/09",
+    "Press kit \u00b7 Page 09"
+   ],
+   [
+    "tem/epk/10",
+    "Press kit \u00b7 Page 10"
+   ]
+  ],
+  "ds": [
+   [
+    "tem/ds/s01.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "tem/ds/s02.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "tem/ds/s03.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "tem/ds/s04.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "tem/ds/s05.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "tem/ds/s06.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "tem/ds/s07.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "tem/ds/s08.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "tem/ds/s09.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "tem/ds/s10.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "tem/ds/s11.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "tem/ds/s12.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "tem/ds/s13.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "tem/ds/s14.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "tem/ds/s15.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "tem/ds/s16.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "tem/ds/s17.webp",
+    [
+     1400,
+     319
+    ]
+   ]
+  ],
+  "ground": "#14100D",
+  "wm_size": [
+   715,
+   443
+  ]
+ },
+ "cm": {
+  "hl": [
+   [
+    "cm/found/hl-1",
+    "Highlight cover \u00b7 Cast"
+   ],
+   [
+    "cm/found/hl-2",
+    "Highlight cover \u00b7 Story"
+   ],
+   [
+    "cm/found/hl-3",
+    "Highlight cover \u00b7 The Village"
+   ],
+   [
+    "cm/found/hl-4",
+    "Highlight cover \u00b7 Updates"
+   ],
+   [
+    "cm/found/hl-5",
+    "Highlight cover \u00b7 Winter"
+   ]
+  ],
+  "tpl": [
+   [
+    "cm/found/tpl-1",
+    "Announcement template"
+   ],
+   [
+    "cm/found/tpl-2",
+    "Character card template"
+   ],
+   [
+    "cm/found/tpl-3",
+    "Countdown template"
+   ],
+   [
+    "cm/found/tpl-4",
+    "Quote card template"
+   ]
+  ],
+  "posts": [
+   [
+    "cm/tease/post-1",
+    "Teaser post \u00b7 A secret mercy"
+   ],
+   [
+    "cm/tease/post-2",
+    "Teaser post \u00b7 The creek draw"
+   ],
+   [
+    "cm/tease/post-3",
+    "Teaser post \u00b7 The thaw"
+   ],
+   [
+    "cm/tease/post-4",
+    "Teaser post \u00b7 Two brothers"
+   ]
+  ],
+  "iw": [
+   [
+    "cm/tease/iw-1",
+    "Fort Halloran garrison notice for the Douglas wagon train"
+   ],
+   [
+    "cm/tease/iw-2",
+    "Upper Missouri Fur and Trading Company receipt for Running Elk"
+   ],
+   [
+    "cm/tease/iw-3",
+    "Steamboat cargo tag for two bales of blankets"
+   ]
+  ],
+  "reveal": [
+   [
+    "cm/reveal/r-0",
+    "Website \u00b7 The world of the film"
+   ],
+   [
+    "cm/reveal/r-1",
+    "Website \u00b7 The main location"
+   ],
+   [
+    "cm/reveal/r-5",
+    "Website \u00b7 Principal cast"
+   ]
+  ],
+  "deck": [
+   [
+    "cm/deck/01",
+    "Slide 01"
+   ],
+   [
+    "cm/deck/02",
+    "Slide 02"
+   ],
+   [
+    "cm/deck/03",
+    "Slide 03"
+   ],
+   [
+    "cm/deck/04",
+    "Slide 04"
+   ],
+   [
+    "cm/deck/05",
+    "Slide 05"
+   ],
+   [
+    "cm/deck/06",
+    "Slide 06"
+   ],
+   [
+    "cm/deck/07",
+    "Slide 07"
+   ],
+   [
+    "cm/deck/08",
+    "Slide 08"
+   ],
+   [
+    "cm/deck/09",
+    "Slide 09"
+   ],
+   [
+    "cm/deck/10",
+    "Slide 10"
+   ],
+   [
+    "cm/deck/11",
+    "Slide 11"
+   ],
+   [
+    "cm/deck/12",
+    "Slide 12"
+   ],
+   [
+    "cm/deck/13",
+    "Slide 13"
+   ],
+   [
+    "cm/deck/14",
+    "Slide 14"
+   ],
+   [
+    "cm/deck/15",
+    "Slide 15"
+   ],
+   [
+    "cm/deck/16",
+    "Slide 16"
+   ],
+   [
+    "cm/deck/17",
+    "Slide 17"
+   ],
+   [
+    "cm/deck/18",
+    "Slide 18"
+   ],
+   [
+    "cm/deck/19",
+    "Slide 19"
+   ],
+   [
+    "cm/deck/20",
+    "Slide 20"
+   ],
+   [
+    "cm/deck/22",
+    "Slide 22"
+   ],
+   [
+    "cm/deck/23",
+    "Slide 23"
+   ]
+  ],
+  "epk": [
+   [
+    "cm/epk/01",
+    "Press kit \u00b7 Page 01"
+   ],
+   [
+    "cm/epk/02",
+    "Press kit \u00b7 Page 02"
+   ],
+   [
+    "cm/epk/03",
+    "Press kit \u00b7 Page 03"
+   ],
+   [
+    "cm/epk/04",
+    "Press kit \u00b7 Page 04"
+   ],
+   [
+    "cm/epk/05",
+    "Press kit \u00b7 Page 05"
+   ],
+   [
+    "cm/epk/06",
+    "Press kit \u00b7 Page 06"
+   ],
+   [
+    "cm/epk/07",
+    "Press kit \u00b7 Page 07"
+   ],
+   [
+    "cm/epk/08",
+    "Press kit \u00b7 Page 08"
+   ],
+   [
+    "cm/epk/09",
+    "Press kit \u00b7 Page 09"
+   ],
+   [
+    "cm/epk/10",
+    "Press kit \u00b7 Page 10"
+   ]
+  ],
+  "ds": [
+   [
+    "cm/ds/s01.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "cm/ds/s02.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "cm/ds/s03.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "cm/ds/s04.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "cm/ds/s05.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "cm/ds/s06.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "cm/ds/s07.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "cm/ds/s08.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "cm/ds/s09.webp",
+    [
+     1400,
+     1400
+    ]
+   ]
+  ],
+  "ground": "#0A0D0E",
+  "wm_size": [
+   664,
+   277
+  ]
+ },
+ "fp": {
+  "hl": [
+   [
+    "fp/found/hl-1",
+    "Highlight cover \u00b7 Cast"
+   ],
+   [
+    "fp/found/hl-2",
+    "Highlight cover \u00b7 Story"
+   ],
+   [
+    "fp/found/hl-3",
+    "Highlight cover \u00b7 The Freeport"
+   ],
+   [
+    "fp/found/hl-4",
+    "Highlight cover \u00b7 The Job"
+   ],
+   [
+    "fp/found/hl-5",
+    "Highlight cover \u00b7 Updates"
+   ]
+  ],
+  "tpl": [
+   [
+    "fp/found/tpl-1",
+    "Announcement template"
+   ],
+   [
+    "fp/found/tpl-2",
+    "Character card template"
+   ],
+   [
+    "fp/found/tpl-3",
+    "Countdown template"
+   ],
+   [
+    "fp/found/tpl-4",
+    "Quote card template"
+   ]
+  ],
+  "posts": [
+   [
+    "fp/tease/post-1",
+    "Teaser post \u00b7 A family business"
+   ],
+   [
+    "fp/tease/post-2",
+    "Teaser post \u00b7 Honor among thieves"
+   ],
+   [
+    "fp/tease/post-3",
+    "Teaser post \u00b7 The last favor"
+   ],
+   [
+    "fp/tease/post-4",
+    "Teaser post \u00b7 Wrong crate"
+   ]
+  ],
+  "iw": [
+   [
+    "fp/tease/iw-1",
+    "Casa Leon reservation card for Henry Blair"
+   ],
+   [
+    "fp/tease/iw-2",
+    "Meridian Bonded Store release slip for crate 0417"
+   ],
+   [
+    "fp/tease/iw-3",
+    "The Old Man\u2019s sealed envelope for Cecelia Wright"
+   ]
+  ],
+  "reveal": [
+   [
+    "fp/reveal/r-0",
+    "Website \u00b7 The world of the film"
+   ],
+   [
+    "fp/reveal/r-2",
+    "Website \u00b7 The freeport"
+   ],
+   [
+    "fp/reveal/r-5",
+    "Website \u00b7 Principal cast"
+   ]
+  ],
+  "deck": [
+   [
+    "fp/deck/01",
+    "Slide 01"
+   ],
+   [
+    "fp/deck/02",
+    "Slide 02"
+   ],
+   [
+    "fp/deck/03",
+    "Slide 03"
+   ],
+   [
+    "fp/deck/04",
+    "Slide 04"
+   ],
+   [
+    "fp/deck/05",
+    "Slide 05"
+   ],
+   [
+    "fp/deck/06",
+    "Slide 06"
+   ],
+   [
+    "fp/deck/07",
+    "Slide 07"
+   ],
+   [
+    "fp/deck/08",
+    "Slide 08"
+   ],
+   [
+    "fp/deck/09",
+    "Slide 09"
+   ],
+   [
+    "fp/deck/10",
+    "Slide 10"
+   ],
+   [
+    "fp/deck/11",
+    "Slide 11"
+   ],
+   [
+    "fp/deck/12",
+    "Slide 12"
+   ],
+   [
+    "fp/deck/13",
+    "Slide 13"
+   ],
+   [
+    "fp/deck/14",
+    "Slide 14"
+   ],
+   [
+    "fp/deck/15",
+    "Slide 15"
+   ],
+   [
+    "fp/deck/16",
+    "Slide 16"
+   ],
+   [
+    "fp/deck/17",
+    "Slide 17"
+   ],
+   [
+    "fp/deck/18",
+    "Slide 18"
+   ],
+   [
+    "fp/deck/19",
+    "Slide 19"
+   ],
+   [
+    "fp/deck/20",
+    "Slide 20"
+   ],
+   [
+    "fp/deck/21",
+    "Slide 21"
+   ],
+   [
+    "fp/deck/23",
+    "Slide 23"
+   ],
+   [
+    "fp/deck/24",
+    "Slide 24"
+   ]
+  ],
+  "epk": [
+   [
+    "fp/epk/01",
+    "Press kit \u00b7 Page 01"
+   ],
+   [
+    "fp/epk/02",
+    "Press kit \u00b7 Page 02"
+   ],
+   [
+    "fp/epk/03",
+    "Press kit \u00b7 Page 03"
+   ],
+   [
+    "fp/epk/04",
+    "Press kit \u00b7 Page 04"
+   ],
+   [
+    "fp/epk/05",
+    "Press kit \u00b7 Page 05"
+   ],
+   [
+    "fp/epk/06",
+    "Press kit \u00b7 Page 06"
+   ],
+   [
+    "fp/epk/07",
+    "Press kit \u00b7 Page 07"
+   ],
+   [
+    "fp/epk/08",
+    "Press kit \u00b7 Page 08"
+   ],
+   [
+    "fp/epk/09",
+    "Press kit \u00b7 Page 09"
+   ],
+   [
+    "fp/epk/10",
+    "Press kit \u00b7 Page 10"
+   ]
+  ],
+  "ds": [
+   [
+    "fp/ds/s01.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "fp/ds/s02.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "fp/ds/s03.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "fp/ds/s04.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "fp/ds/s05.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "fp/ds/s06.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "fp/ds/s07.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "fp/ds/s08.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "fp/ds/s09.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "fp/ds/s10.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "fp/ds/s11.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "fp/ds/s12.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "fp/ds/s13.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "fp/ds/s14.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "fp/ds/s15.webp",
+    [
+     1400,
+     788
+    ]
+   ]
+  ],
+  "ground": "#0A0A0C",
+  "wm_size": [
+   844,
+   125
+  ]
+ },
+ "sfots": {
+  "ds": [
+   [
+    "sfots/ds/s01.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "sfots/ds/s02.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "sfots/ds/s03.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "sfots/ds/s04.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "sfots/ds/s05.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "sfots/ds/s06.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "sfots/ds/s07.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "sfots/ds/s08.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "sfots/ds/s09.webp",
+    [
+     1400,
+     1400
+    ]
+   ]
+  ],
+  "ground": "#05080C",
+  "wm_size": [
+   724,
+   237
+  ],
+  "hl": [
+   [
+    "sfots/found/hl-story",
+    "Highlight cover \u00b7 Story"
+   ],
+   [
+    "sfots/found/hl-cast",
+    "Highlight cover \u00b7 Cast"
+   ],
+   [
+    "sfots/found/hl-delphi",
+    "Highlight cover \u00b7 Delphi"
+   ],
+   [
+    "sfots/found/hl-europa",
+    "Highlight cover \u00b7 Europa"
+   ],
+   [
+    "sfots/found/hl-updates",
+    "Highlight cover \u00b7 Updates"
+   ]
+  ],
+  "tpl": [
+   [
+    "sfots/found/announce",
+    "Announcement template"
+   ],
+   [
+    "sfots/found/character",
+    "Character card template"
+   ],
+   [
+    "sfots/found/quote",
+    "Quote card template"
+   ],
+   [
+    "sfots/found/countdown",
+    "Countdown template"
+   ]
+  ],
+  "posts": [
+   [
+    "sfots/tease/post-1",
+    "Teaser post \u00b7 A dying world"
+   ],
+   [
+    "sfots/tease/post-2",
+    "Teaser post \u00b7 An impossible discovery"
+   ],
+   [
+    "sfots/tease/post-3",
+    "Teaser post \u00b7 The memory of her"
+   ],
+   [
+    "sfots/tease/post-4",
+    "Teaser post \u00b7 A gathering darkness"
+   ]
+  ],
+  "iw": [
+   [
+    "sfots/tease/log",
+    "Delphi Array observation log"
+   ],
+   [
+    "sfots/tease/memorial",
+    "Memorial card for Dr. Hope Springer"
+   ],
+   [
+    "sfots/tease/badge",
+    "Trevis Scientific staff badge"
+   ]
+  ],
+  "reveal": [
+   [
+    "sfots/reveal/world",
+    "Website \u00b7 The world of the film"
+   ],
+   [
+    "sfots/reveal/location",
+    "Website \u00b7 The main location"
+   ],
+   [
+    "sfots/reveal/cast",
+    "Website \u00b7 Principal cast"
+   ]
+  ],
+  "deck": [
+   [
+    "sfots/deck/01",
+    "Slide 01 \u00b7 Title"
+   ],
+   [
+    "sfots/deck/02",
+    "Slide 02 \u00b7 Logline"
+   ],
+   [
+    "sfots/deck/03",
+    "Slide 03 \u00b7 Synopsis"
+   ],
+   [
+    "sfots/deck/04",
+    "Slide 04 \u00b7 A dying world"
+   ],
+   [
+    "sfots/deck/05",
+    "Slide 05 \u00b7 An impossible discovery"
+   ],
+   [
+    "sfots/deck/06",
+    "Slide 06 \u00b7 The memory of her"
+   ],
+   [
+    "sfots/deck/07",
+    "Slide 07 \u00b7 A gathering darkness"
+   ],
+   [
+    "sfots/deck/08",
+    "Slide 08 \u00b7 An army without a conscience"
+   ],
+   [
+    "sfots/deck/09",
+    "Slide 09 \u00b7 Beyond the light"
+   ],
+   [
+    "sfots/deck/10",
+    "Slide 10 \u00b7 Characters"
+   ],
+   [
+    "sfots/deck/11",
+    "Slide 11 \u00b7 Dr. Brody Springer"
+   ],
+   [
+    "sfots/deck/12",
+    "Slide 12 \u00b7 Dr. Hope Springer"
+   ],
+   [
+    "sfots/deck/13",
+    "Slide 13 \u00b7 Rebekah Trevis"
+   ],
+   [
+    "sfots/deck/14",
+    "Slide 14 \u00b7 Dr. Abraham Trevis"
+   ],
+   [
+    "sfots/deck/15",
+    "Slide 15 \u00b7 Dr. Lindsay Baird"
+   ],
+   [
+    "sfots/deck/16",
+    "Slide 16 \u00b7 Dr. Stephen Khang"
+   ],
+   [
+    "sfots/deck/17",
+    "Slide 17 \u00b7 Blake Forrest"
+   ],
+   [
+    "sfots/deck/18",
+    "Slide 18 \u00b7 General Colechurch"
+   ],
+   [
+    "sfots/deck/19",
+    "Slide 19 \u00b7 Notable technologies"
+   ],
+   [
+    "sfots/deck/22",
+    "Slide 22 \u00b7 The team"
+   ],
+   [
+    "sfots/deck/23",
+    "Slide 23 \u00b7 Closing"
+   ],
+   [
+    "sfots/deck/24",
+    "Slide 24 \u00b7 Created by Gloss"
+   ]
+  ],
+  "epk": [
+   [
+    "sfots/epk/01",
+    "Press kit \u00b7 Page 01"
+   ],
+   [
+    "sfots/epk/02",
+    "Press kit \u00b7 Page 02"
+   ],
+   [
+    "sfots/epk/03",
+    "Press kit \u00b7 Page 03"
+   ],
+   [
+    "sfots/epk/04",
+    "Press kit \u00b7 Page 04"
+   ],
+   [
+    "sfots/epk/05",
+    "Press kit \u00b7 Page 05"
+   ],
+   [
+    "sfots/epk/06",
+    "Press kit \u00b7 Page 06"
+   ],
+   [
+    "sfots/epk/07",
+    "Press kit \u00b7 Page 07"
+   ],
+   [
+    "sfots/epk/08",
+    "Press kit \u00b7 Page 08"
+   ],
+   [
+    "sfots/epk/09",
+    "Press kit \u00b7 Page 09"
+   ],
+   [
+    "sfots/epk/10",
+    "Press kit \u00b7 Page 10"
+   ]
+  ]
+ }
+}
