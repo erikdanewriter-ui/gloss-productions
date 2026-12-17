@@ -1510,5 +1510,242 @@
     "Press kit \u00b7 Page 10"
    ]
   ]
+ },
+ "wb": {
+  "ground": "#0E0F12",
+  "deck": [
+   [
+    "wb/deck/01",
+    "Slide 01"
+   ],
+   [
+    "wb/deck/02",
+    "Slide 02"
+   ],
+   [
+    "wb/deck/03",
+    "Slide 03"
+   ],
+   [
+    "wb/deck/04",
+    "Slide 04"
+   ],
+   [
+    "wb/deck/05",
+    "Slide 05"
+   ],
+   [
+    "wb/deck/06",
+    "Slide 06"
+   ],
+   [
+    "wb/deck/07",
+    "Slide 07"
+   ],
+   [
+    "wb/deck/08",
+    "Slide 08"
+   ],
+   [
+    "wb/deck/09",
+    "Slide 09"
+   ],
+   [
+    "wb/deck/10",
+    "Slide 10"
+   ],
+   [
+    "wb/deck/11",
+    "Slide 11"
+   ],
+   [
+    "wb/deck/12",
+    "Slide 12"
+   ],
+   [
+    "wb/deck/13",
+    "Slide 13"
+   ],
+   [
+    "wb/deck/14",
+    "Slide 14"
+   ],
+   [
+    "wb/deck/15",
+    "Slide 15"
+   ],
+   [
+    "wb/deck/16",
+    "Slide 16"
+   ],
+   [
+    "wb/deck/17",
+    "Slide 17"
+   ],
+   [
+    "wb/deck/18",
+    "Slide 18"
+   ],
+   [
+    "wb/deck/19",
+    "Slide 19"
+   ],
+   [
+    "wb/deck/20",
+    "Slide 20"
+   ],
+   [
+    "wb/deck/22",
+    "Slide 22"
+   ],
+   [
+    "wb/deck/23",
+    "Slide 23"
+   ]
+  ],
+  "ds": [
+   [
+    "wb/ds/s01.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "wb/ds/s02.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "wb/ds/s03.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "wb/ds/s04.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "wb/ds/s05.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "wb/ds/s06.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "wb/ds/s07.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "wb/ds/s08.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "wb/ds/s09.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "wb/ds/s10.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "wb/ds/s11.webp",
+    [
+     1400,
+     1400
+    ]
+   ],
+   [
+    "wb/ds/s12.webp",
+    [
+     1400,
+     773
+    ]
+   ]
+  ],
+  "feed": [
+   [
+    "wb/feed-a-house-of-secrets",
+    "Social promo \u00b7 A house of secrets"
+   ],
+   [
+    "wb/feed-a-war-mother",
+    "Social promo \u00b7 A war mother"
+   ],
+   [
+    "wb/feed-based-on-a-true-story",
+    "Social promo \u00b7 Based on a true story"
+   ],
+   [
+    "wb/feed-the-hunger-winter",
+    "Social promo \u00b7 The Hunger Winter"
+   ]
+  ],
+  "story": [
+   [
+    "wb/story-a-house-of-secrets",
+    "Story \u00b7 A house of secrets"
+   ],
+   [
+    "wb/story-a-war-mother",
+    "Story \u00b7 A war mother"
+   ],
+   [
+    "wb/story-based-on-a-true-story",
+    "Story \u00b7 Based on a true story"
+   ],
+   [
+    "wb/story-the-hunger-winter",
+    "Story \u00b7 The Hunger Winter"
+   ]
+  ],
+  "reveal": [
+   [
+    "wb/reveal/r-0",
+    "Website \u00b7 Logline"
+   ],
+   [
+    "wb/reveal/r-1",
+    "Website \u00b7 Teaser player"
+   ],
+   [
+    "wb/reveal/r-2",
+    "Website \u00b7 Story"
+   ],
+   [
+    "wb/reveal/r-3",
+    "Website \u00b7 Principal cast"
+   ],
+   [
+    "wb/reveal/r-4",
+    "Website \u00b7 The true story"
+   ]
+  ]
  }
 }

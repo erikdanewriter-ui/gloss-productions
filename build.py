@@ -49,6 +49,12 @@ FILMS = [
          ds_h='Every job is two jobs',
          ds_b='The identity is called The Inside Man. Each frame shows one thing plainly and lets a second meaning sit just behind it, the way every job in the film hides another.',
          credits=[('Produced by', 'Chris Taylor'), ('Produced by', 'Ryan Hamilton'), ('Written by', 'Eric Belgau')]),
+    dict(k='wb', t='Wolfsbergen', g='Historical drama · Based on a true story', slug='wolfsbergen',
+         wm=('assets/films/wb/wordmark.svg', 910, 86),
+         vimeo=('1255963241', '1256016182'), av_poster='wb/plate-title', deck_poster='wb/plate-house', campaign='compact',
+         ds_h='A war fought inside the walls',
+         ds_b='The identity is called The Threshold. Everything in the film depends on one line: the door, the wall, the floorboards over a hidden room. The title stands on that line, whole and unbroken, and every frame knows which side of it it is on.',
+         credits=[('Written by', 'Eric Belgau')]),
 ]
 for f in FILMS:
     f['url'] = f'films/{f["slug"]}/'
@@ -378,6 +384,30 @@ def contact():
     page('contact', 'Contact · Gloss Productions', 'Contact Gloss Productions.', body, 'Contact', solid=True)
 
 # ---------------------------------------------------------------- Film pages
+def compact_campaign(p, f, m, g):
+    k = f['k']
+    return f'''<section id="tease" class="part"><div class="wrap">
+  <div class="hd rv"><div><p class="label">Tease</p><h2 class="headline">First looks</h2></div>
+    <p class="body">Social promos built from the story’s strongest beats, each made for both the feed and full-screen stories.</p></div>
+  <div class="sublabel rv" style="margin-top:0"><p class="label">Feed</p></div>
+  <div class="grid g4 rv">{g(m["feed"], "tease", "(max-width:900px) 45vw, 23vw")}</div>
+  <div class="sublabel rv"><p class="label">Stories</p></div>
+  <div class="grid g4 rv">{g(m["story"], "tease", "(max-width:900px) 45vw, 23vw")}</div>
+</div></section>
+
+<section id="reveal" class="part"><div class="wrap">
+  <div class="hd rv"><div><p class="label">Reveal</p><h2 class="headline">The poster and the film’s own website</h2></div>
+    <p class="body">The official one-sheet, and a complete website design for the film, desktop and mobile: hero, logline, teaser player, story, principal cast, and the true story behind it.</p></div>
+  <div class="poster-set rv">
+    {zoom(p, f"{k}/poster", "Official poster", "reveal", "(max-width:760px) 90vw, 42vw", "Official poster")}
+    <div>{zoom(p, f"{k}/reveal/hero", "Website · Desktop hero", "reveal", "(max-width:760px) 90vw, 48vw", "Website · Desktop")}
+      <div style="max-width:46%;margin-top:clamp(12px,1.4vw,24px)">{zoom(p, f"{k}/reveal/mobile", "Website · Mobile first screen", "reveal", "(max-width:760px) 45vw, 22vw", "Website · Mobile")}</div></div>
+  </div>
+  <div class="sublabel rv"><p class="label">Inside the site</p></div>
+  <div class="rv">{carousel(p, m["reveal"], "reveal", "56%", "(max-width:760px) 90vw, 55vw", extra="bleed strip")}</div>
+</div></section>
+'''
+
 def film_page(i):
     f = FILMS[i]; k = f['k']; m = MAN[k]; p = '{p}'; T = f['t']
     nxt = FILMS[(i + 1) % len(FILMS)]
@@ -385,47 +415,14 @@ def film_page(i):
     ds = ''.join(f'<img src="{p}assets/img/{path}" width="{w}" height="{h}" alt="{E(T)} design system, part {n + 1}" loading="lazy" decoding="async">'
                  for n, (path, (w, h)) in enumerate(m['ds']))
     yt = f'{k}/found/youtube'
-    iw = ''.join(f'<figure class="iw">{zoom(p, a, b, "tease", "(max-width:760px) 46vw, 28vw")}<figcaption class="caption">{E(b)}</figcaption></figure>' for a, b in m['iw'])
-    wmsrc, ww, wh = f['wm']
-    body = f'''
-<section class="ftitle" style="--film-ground:{f["ground"]}" aria-label="{E(T)}">
-  <div class="mark"><img src="{p}{wmsrc}" alt="{E(T)}" width="{ww}" height="{wh}"></div>
-  <p class="label">{E(f["g"])}</p>
-</section>
-
-<nav class="subnav" aria-label="On this page"><div class="wrap">
-  <span class="grp">The pitch</span><a href="#design-system">Design system</a><a href="#pitch-deck">Pitch deck</a><a href="#audiovisual-pitch">Audiovisual pitch</a>
-  <span class="sep"></span>
-  <span class="grp">The campaign</span><a href="#foundation">Foundation</a><a href="#tease">Tease</a><a href="#reveal">Reveal</a><a href="#release">Release</a>
-</div></nav>
-
-<div id="pitch" class="chapline"><div class="wrap"><p class="label gold">Chapter one · The pitch</p><span></span></div></div>
-
-<section id="design-system" class="part"><div class="wrap">
-  <div class="hd rv"><div><p class="label">Design system</p><h2 class="headline">{f["ds_h"]}</h2></div>
-    <p class="body">{f["ds_b"]}</p></div>
-  <div class="dsview rv"><div class="scroller" tabindex="0" aria-label="{E(T)} design system guide, scroll to read">{ds}</div><p class="caption hint">Scroll inside the guide to read it top to bottom</p></div>
-</div></section>
-
-<section id="pitch-deck" class="part"><div class="wrap">
-  <div class="hd rv"><div><p class="label">Pitch deck</p><h2 class="headline">The story, told to win the room</h2></div>
-    <p class="body">Built strictly from the design system: the logline, the story, the characters, the world of the film, and the team. Delivered as PDF, PowerPoint, and the animated version below.</p></div>
-  <div class="rv">{video(p, f["vimeo"][0], T, "Animated pitch deck", yt)}</div>
-  <div class="sublabel rv"><p class="label">The slides</p><span class="caption">Select any slide to enlarge</span></div>
-  <div class="rv">{carousel(p, m["deck"], "deck", "58%", "(max-width:760px) 90vw, 56vw", extra="bleed")}</div>
-</div></section>
-
-<section id="audiovisual-pitch" class="part"><div class="wrap">
-  <div class="hd rv"><div><p class="label">Audiovisual pitch</p><h2 class="headline">The pitch, given a voice</h2></div>
-    <p class="body">The deck becomes a short film: slow movement through the plates, a narrator reading the story and introducing the characters, and an original score.</p></div>
-  <div class="rv">{video(p, f["vimeo"][1], T, "Audiovisual pitch", f["av_poster"])}</div>
-</div></section>
-
-<div class="wrap"><div class="hinge rv"><div class="c"><p class="label gold">The turn</p><p class="headline">Funding</p><span class="caption">The campaign begins once the money is in</span></div></div></div>
-
-<div id="campaign" class="chapline"><div class="wrap"><p class="label gold">Chapter two · The campaign</p><span></span></div></div>
-
-<section id="foundation" class="part"><div class="wrap">
+    deck_poster = f.get('deck_poster', yt)
+    if f.get('campaign') == 'compact':
+        camp_nav = '<a href="#tease">Tease</a><a href="#reveal">Reveal</a>'
+        camp = compact_campaign(p, f, m, g)
+    else:
+        camp_nav = '<a href="#foundation">Foundation</a><a href="#tease">Tease</a><a href="#reveal">Reveal</a><a href="#release">Release</a>'
+        iw = ''.join(f'<figure class="iw">{zoom(p, a, b, "tease", "(max-width:760px) 46vw, 28vw")}<figcaption class="caption">{E(b)}</figcaption></figure>' for a, b in m['iw'])
+        camp = f'''<section id="foundation" class="part"><div class="wrap">
   <div class="hd rv"><div><p class="label">Foundation</p><h2 class="headline">A home for the film online</h2></div>
     <p class="body">The social profile kit and post templates: channel banners, avatars, highlight covers, and ready-to-use templates for announcements, characters, quotes, and countdowns.</p></div>
   <div class="rv">{zoom(p, yt, "YouTube channel banner", "found", "100vw", "YouTube channel banner")}</div>
@@ -456,7 +453,7 @@ def film_page(i):
     <div class="phone">{zoom(p, f"{k}/reveal/mobile", "Website · Mobile first screen", "reveal", "(max-width:760px) 60vw, 22vw", "Mobile")}</div>
   </div>
   <div class="sublabel rv"><p class="label">Inside the site</p></div>
-  <div class="rv">{carousel(p, m["reveal"], "reveal", "56%", "(max-width:760px) 90vw, 55vw", extra="bleed")}</div>
+  <div class="rv">{carousel(p, m["reveal"], "reveal", "56%", "(max-width:760px) 90vw, 55vw", extra="bleed strip")}</div>
 </div></section>
 
 <section id="release" class="part"><div class="wrap">
@@ -467,6 +464,47 @@ def film_page(i):
   <div class="rv">{carousel(p, [(f"{k}/release/tradead", "Trade ad · Full page")] + m["epk"], "release", "30%", "(max-width:760px) 70vw, 30vw", extra="bleed", wm="72%")}</div>
 </div></section>
 
+'''
+    wmsrc, ww, wh = f['wm']
+    body = f'''
+<section class="ftitle" style="--film-ground:{f["ground"]}" aria-label="{E(T)}">
+  <div class="mark"><img src="{p}{wmsrc}" alt="{E(T)}" width="{ww}" height="{wh}"></div>
+  <p class="label">{E(f["g"])}</p>
+</section>
+
+<nav class="subnav" aria-label="On this page"><div class="wrap">
+  <span class="grp">The pitch</span><a href="#design-system">Design system</a><a href="#pitch-deck">Pitch deck</a><a href="#audiovisual-pitch">Audiovisual pitch</a>
+  <span class="sep"></span>
+  <span class="grp">The campaign</span>{camp_nav}
+</div></nav>
+
+<div id="pitch" class="chapline"><div class="wrap"><p class="label gold">Chapter one · The pitch</p><span></span></div></div>
+
+<section id="design-system" class="part"><div class="wrap">
+  <div class="hd rv"><div><p class="label">Design system</p><h2 class="headline">{f["ds_h"]}</h2></div>
+    <p class="body">{f["ds_b"]}</p></div>
+  <div class="dsview rv"><div class="scroller" tabindex="0" aria-label="{E(T)} design system guide, scroll to read">{ds}</div><p class="caption hint">Scroll inside the guide to read it top to bottom</p></div>
+</div></section>
+
+<section id="pitch-deck" class="part"><div class="wrap">
+  <div class="hd rv"><div><p class="label">Pitch deck</p><h2 class="headline">The story, told to win the room</h2></div>
+    <p class="body">Built strictly from the design system: the logline, the story, the characters, the world of the film, and the team. Delivered as PDF, PowerPoint, and the animated version below.</p></div>
+  <div class="rv">{video(p, f["vimeo"][0], T, "Animated pitch deck", deck_poster)}</div>
+  <div class="sublabel rv"><p class="label">The slides</p><span class="caption">Select any slide to enlarge</span></div>
+  <div class="rv">{carousel(p, m["deck"], "deck", "58%", "(max-width:760px) 90vw, 56vw", extra="bleed")}</div>
+</div></section>
+
+<section id="audiovisual-pitch" class="part"><div class="wrap">
+  <div class="hd rv"><div><p class="label">Audiovisual pitch</p><h2 class="headline">The pitch, given a voice</h2></div>
+    <p class="body">The deck becomes a short film: slow movement through the plates, a narrator reading the story and introducing the characters, and an original score.</p></div>
+  <div class="rv">{video(p, f["vimeo"][1], T, "Audiovisual pitch", f["av_poster"])}</div>
+</div></section>
+
+<div class="wrap"><div class="hinge rv"><div class="c"><p class="label gold">The turn</p><p class="headline">Funding</p><span class="caption">The campaign begins once the money is in</span></div></div></div>
+
+<div id="campaign" class="chapline"><div class="wrap"><p class="label gold">Chapter two · The campaign</p><span></span></div></div>
+
+{camp}
 <section class="section" style="border-top:1px solid var(--line)"><div class="wrap">
   <a class="next rv" href="{p}{nxt["url"]}">
     <div><p class="label">Next on the slate</p><h2 class="headline" style="margin-top:18px"><i>{E(nxt["t"])}</i></h2><p class="caption" style="margin-top:12px">{E(nxt["g"])}</p><span class="link" style="margin-top:28px">View the work</span></div>
