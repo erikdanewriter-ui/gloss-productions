@@ -55,6 +55,12 @@ FILMS = [
          ds_h='A war fought inside the walls',
          ds_b='The identity is called The Threshold. Everything in the film depends on one line: the door, the wall, the floorboards over a hidden room. The title stands on that line, whole and unbroken, and every frame knows which side of it it is on.',
          credits=[('Written by', 'Eric Belgau')]),
+    dict(k='cr', t='CONELRAD', g='Historical drama · October 1962', slug='conelrad',
+         wm=('assets/films/cr/wordmark.svg', 846, 158),
+         vimeo=('1258599221', '1258599065'), av_poster='cr/plate-night', deck_poster='cr/plate-title', campaign='rich',
+         ds_h='Two marks, and the silence around them',
+         ds_b='A radio dial has two places that matter, 640 and 1240. The title breaks in exactly two places as well, CON, EL, RAD, and the system puts the two emergency marks in those breaks. One amber lamp in the dark, and red saved for the alarm alone.',
+         credits=[('Written by', 'Dane Wirsing')]),
 ]
 for f in FILMS:
     f['url'] = f'films/{f["slug"]}/'
@@ -384,6 +390,77 @@ def contact():
     page('contact', 'Contact · Gloss Productions', 'Contact Gloss Productions.', body, 'Contact', solid=True)
 
 # ---------------------------------------------------------------- Film pages
+def rich_campaign(p, f, m, g):
+    k = f['k']
+    iw = ''.join(f'<figure class="iw">{zoom(p, a, b, "tease", "(max-width:760px) 46vw, 24vw")}<figcaption class="caption">{E(b)}</figcaption></figure>' for a, b in m['iw'])
+    gif = lambda s: f'<figure class="gif"><img src="{p}assets/media/{k}/banner-{s}.gif" width="{s.split("x")[0]}" height="{s.split("x")[1]}" alt="Animated web banner, {s}" loading="lazy"><figcaption class="caption">{s}</figcaption></figure>'
+    banners = f'<div class="gcol">{gif("970x250")}{gif("728x90")}{gif("300x250")}</div><div class="gcol tall">{gif("300x600")}</div>'
+    return f'''<section id="foundation" class="part"><div class="wrap">
+  <div class="hd rv"><div><p class="label">Foundation</p><h2 class="headline">A home for the film online</h2></div>
+    <p class="body">Key art, the social profile kit, and post templates: channel banners and headers, highlight covers, and ready-to-use templates for announcements, characters, quotes, and countdowns.</p></div>
+  <div class="poster-set rv">
+    {zoom(p, f"{k}/found/keyart-v", "Key art · Vertical", "found", "(max-width:760px) 90vw, 40vw", "Key art · Vertical")}
+    <div>{zoom(p, f"{k}/found/keyart", "Key art · Horizontal, textless", "found", "(max-width:760px) 90vw, 50vw", "Key art · Horizontal, textless")}
+      <div style="margin-top:clamp(12px,1.4vw,24px)">{zoom(p, f"{k}/found/youtube", "YouTube channel banner", "found", "(max-width:760px) 90vw, 50vw", "YouTube channel banner")}</div></div>
+  </div>
+  <div class="grid g2 rv" style="margin-top:clamp(12px,1.4vw,24px)">{zoom(p, f"{k}/found/x", "X header", "found", "(max-width:760px) 90vw, 45vw", "X header")}{zoom(p, f"{k}/found/fb", "Facebook cover", "found", "(max-width:760px) 90vw, 45vw", "Facebook cover")}</div>
+  <div class="sublabel rv"><p class="label">Highlight covers</p></div>
+  <div class="grid g5 rv">{g(m["hl"], "found", "(max-width:900px) 45vw, 18vw")}</div>
+  <div class="sublabel rv"><p class="label">Post templates</p></div>
+  <div class="grid g4 rv">{g(m["tpl"], "found", "(max-width:900px) 45vw, 23vw")}</div>
+</div></section>
+
+<section id="tease" class="part"><div class="wrap">
+  <div class="hd rv"><div><p class="label">Tease</p><h2 class="headline">First looks</h2></div>
+    <p class="body">A set of teaser posters, story-beat social promos, and in-world pieces made as if they came from inside the station: a 1962 newspaper ad, a KWHV radio card, the transmitter log, and a repair tag.</p></div>
+  <div class="grid g4 rv">{g(m["tposters"], "tease", "(max-width:900px) 45vw, 23vw")}</div>
+  <div class="sublabel rv"><p class="label">Social promos</p></div>
+  <div class="grid g3 rv">{g(m["posts"], "tease", "(max-width:900px) 45vw, 30vw")}</div>
+</div>
+<div class="band" style="margin-top:clamp(48px,6vw,88px)"><div class="wrap">
+  <div class="sublabel rv" style="margin-top:0"><p class="label">In-world pieces</p><span class="caption">Printed props from KWHV</span></div>
+  <div class="paper four rv">{iw}</div>
+</div></div></section>
+
+<section id="reveal" class="part"><div class="wrap">
+  <div class="hd rv"><div><p class="label">Reveal</p><h2 class="headline">The poster, the faces, and the film’s own website</h2></div>
+    <p class="body">The official one-sheet, a character poster for each of the principals, a swipe-to-tune carousel, and a complete website design for the film, desktop and mobile.</p></div>
+  <div class="poster-set rv">
+    {zoom(p, f"{k}/reveal/poster", "Official poster", "reveal", "(max-width:760px) 90vw, 42vw", "Official poster")}
+    <div class="grid g2">{g(m["chars"][:4], "reveal", "(max-width:760px) 45vw, 24vw")}</div>
+  </div>
+  <div class="grid g4 rv" style="margin-top:clamp(12px,1.4vw,24px)">{g(m["chars"][4:], "reveal", "(max-width:900px) 45vw, 23vw")}</div>
+  <div class="sublabel rv"><p class="label">Character posters</p><span class="caption">The full set, in a row</span></div>
+  <div class="rv">{zoom(p, f"{k}/reveal/charrow", "Character posters in a row", "reveal", "100vw")}</div>
+  <div class="sublabel rv"><p class="label">Swipe to tune</p><span class="caption">A seven-card Instagram carousel</span></div>
+  <div class="rv">{carousel(p, m["swipe"], "reveal", "26%", "(max-width:760px) 70vw, 26vw", extra="bleed", wm="70%")}</div>
+  <div class="sublabel rv"><p class="label">The film’s own website</p></div>
+  <div class="pair rv">
+    {zoom(p, f"{k}/reveal/hero", "Website · Desktop hero", "reveal", "(max-width:760px) 90vw, 70vw", "Desktop")}
+    <div class="phone">{zoom(p, f"{k}/reveal/mobile", "Website · Mobile first screen", "reveal", "(max-width:760px) 60vw, 22vw", "Mobile")}</div>
+  </div>
+  <div class="rv" style="margin-top:clamp(20px,2.4vw,40px)">{carousel(p, m["reveal"], "reveal", "56%", "(max-width:760px) 90vw, 55vw", extra="bleed strip")}</div>
+</div></section>
+
+<section id="release" class="part"><div class="wrap">
+  <div class="hd rv"><div><p class="label">Release</p><h2 class="headline">On the page, on the road, and on the air</h2></div>
+    <p class="body">A full-page trade ad, roadside billboards, a day-by-day countdown through the thirteen days of the crisis, a radio spot, animated web banners, and the press kit.</p></div>
+  <div class="rv">{zoom(p, f"{k}/release/mockup", "Trade ad in a magazine spread", "release", "100vw", "Trade ad · Magazine spread")}</div>
+  <div class="sublabel rv"><p class="label">Billboards</p></div>
+  <div class="rv">{carousel(p, m["bill"], "release", "56%", "(max-width:760px) 90vw, 55vw", extra="bleed strip")}</div>
+  <div class="sublabel rv"><p class="label">Thirteen days</p><span class="caption">One post for each day of the crisis</span></div>
+  <div class="rv">{carousel(p, m["days"], "release", "24%", "(max-width:760px) 70vw, 24vw", extra="bleed", wm="70%")}</div>
+  <div class="audio rv">
+    <div><p class="label">Radio spot</p><p class="sub">“Dead air”</p><p class="caption">Thirty seconds</p></div>
+    <audio controls preload="none" src="{p}assets/media/{k}/radio-spot-dead-air.mp3">Your browser cannot play this audio.</audio>
+  </div>
+  <div class="sublabel rv"><p class="label">Animated web banners</p></div>
+  <div class="gifs rv">{banners}</div>
+  <div class="sublabel rv"><p class="label">Trade ad and press kit</p><span class="caption">Select any page to enlarge</span></div>
+  <div class="rv">{carousel(p, [(f"{k}/release/tradead", "Trade ad · Full page")] + m["epk"], "release", "30%", "(max-width:760px) 70vw, 30vw", extra="bleed", wm="72%")}</div>
+</div></section>
+'''
+
 def compact_campaign(p, f, m, g):
     k = f['k']
     return f'''<section id="tease" class="part"><div class="wrap">
@@ -416,7 +493,10 @@ def film_page(i):
                  for n, (path, (w, h)) in enumerate(m['ds']))
     yt = f'{k}/found/youtube'
     deck_poster = f.get('deck_poster', yt)
-    if f.get('campaign') == 'compact':
+    if f.get('campaign') == 'rich':
+        camp_nav = '<a href="#foundation">Foundation</a><a href="#tease">Tease</a><a href="#reveal">Reveal</a><a href="#release">Release</a>'
+        camp = rich_campaign(p, f, m, g)
+    elif f.get('campaign') == 'compact':
         camp_nav = '<a href="#tease">Tease</a><a href="#reveal">Reveal</a>'
         camp = compact_campaign(p, f, m, g)
     else:

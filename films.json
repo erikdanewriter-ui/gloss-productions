@@ -1747,5 +1747,595 @@
     "Website \u00b7 The true story"
    ]
   ]
+ },
+ "cr": {
+  "ground": "#0D0F0E",
+  "deck": [
+   [
+    "cr/deck/01",
+    "Slide 01"
+   ],
+   [
+    "cr/deck/02",
+    "Slide 02"
+   ],
+   [
+    "cr/deck/03",
+    "Slide 03"
+   ],
+   [
+    "cr/deck/04",
+    "Slide 04"
+   ],
+   [
+    "cr/deck/05",
+    "Slide 05"
+   ],
+   [
+    "cr/deck/06",
+    "Slide 06"
+   ],
+   [
+    "cr/deck/07",
+    "Slide 07"
+   ],
+   [
+    "cr/deck/08",
+    "Slide 08"
+   ],
+   [
+    "cr/deck/09",
+    "Slide 09"
+   ],
+   [
+    "cr/deck/10",
+    "Slide 10"
+   ],
+   [
+    "cr/deck/11",
+    "Slide 11"
+   ],
+   [
+    "cr/deck/12",
+    "Slide 12"
+   ],
+   [
+    "cr/deck/13",
+    "Slide 13"
+   ],
+   [
+    "cr/deck/14",
+    "Slide 14"
+   ],
+   [
+    "cr/deck/15",
+    "Slide 15"
+   ],
+   [
+    "cr/deck/16",
+    "Slide 16"
+   ],
+   [
+    "cr/deck/17",
+    "Slide 17"
+   ],
+   [
+    "cr/deck/18",
+    "Slide 18"
+   ],
+   [
+    "cr/deck/19",
+    "Slide 19"
+   ],
+   [
+    "cr/deck/20",
+    "Slide 20"
+   ],
+   [
+    "cr/deck/21",
+    "Slide 21"
+   ],
+   [
+    "cr/deck/22",
+    "Slide 22"
+   ],
+   [
+    "cr/deck/23",
+    "Slide 23"
+   ],
+   [
+    "cr/deck/24",
+    "Slide 24"
+   ],
+   [
+    "cr/deck/25",
+    "Slide 25"
+   ],
+   [
+    "cr/deck/27",
+    "Slide 27"
+   ],
+   [
+    "cr/deck/28",
+    "Slide 28"
+   ]
+  ],
+  "ds": [
+   [
+    "cr/ds/s01.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "cr/ds/s02.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "cr/ds/s03.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "cr/ds/s04.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "cr/ds/s05.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "cr/ds/s06.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "cr/ds/s07.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "cr/ds/s08.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "cr/ds/s09.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "cr/ds/s10.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "cr/ds/s11.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "cr/ds/s12.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "cr/ds/s13.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "cr/ds/s14.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "cr/ds/s15.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "cr/ds/s16.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "cr/ds/s17.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "cr/ds/s18.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "cr/ds/s19.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "cr/ds/s20.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "cr/ds/s21.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "cr/ds/s22.webp",
+    [
+     1400,
+     788
+    ]
+   ],
+   [
+    "cr/ds/s23.webp",
+    [
+     1400,
+     788
+    ]
+   ]
+  ],
+  "epk": [
+   [
+    "cr/epk/01",
+    "Press kit \u00b7 Page 01"
+   ],
+   [
+    "cr/epk/02",
+    "Press kit \u00b7 Page 02"
+   ],
+   [
+    "cr/epk/03",
+    "Press kit \u00b7 Page 03"
+   ],
+   [
+    "cr/epk/04",
+    "Press kit \u00b7 Page 04"
+   ],
+   [
+    "cr/epk/05",
+    "Press kit \u00b7 Page 05"
+   ],
+   [
+    "cr/epk/06",
+    "Press kit \u00b7 Page 06"
+   ],
+   [
+    "cr/epk/07",
+    "Press kit \u00b7 Page 07"
+   ],
+   [
+    "cr/epk/08",
+    "Press kit \u00b7 Page 08"
+   ],
+   [
+    "cr/epk/09",
+    "Press kit \u00b7 Page 09"
+   ],
+   [
+    "cr/epk/10",
+    "Press kit \u00b7 Page 10"
+   ]
+  ],
+  "hl": [
+   [
+    "cr/found/hl-1",
+    "Highlight cover \u00b7 Cast"
+   ],
+   [
+    "cr/found/hl-2",
+    "Highlight cover \u00b7 Story"
+   ],
+   [
+    "cr/found/hl-3",
+    "Highlight cover \u00b7 The Dial"
+   ],
+   [
+    "cr/found/hl-4",
+    "Highlight cover \u00b7 The Valley"
+   ],
+   [
+    "cr/found/hl-5",
+    "Highlight cover \u00b7 Updates"
+   ]
+  ],
+  "tpl": [
+   [
+    "cr/found/tpl-1",
+    "Announcement template"
+   ],
+   [
+    "cr/found/tpl-2",
+    "Character card template"
+   ],
+   [
+    "cr/found/tpl-3",
+    "Countdown template"
+   ],
+   [
+    "cr/found/tpl-4",
+    "Quote card template"
+   ]
+  ],
+  "tposters": [
+   [
+    "cr/tease/poster-1",
+    "Teaser poster \u00b7 Before dawn"
+   ],
+   [
+    "cr/tease/poster-2",
+    "Teaser poster \u00b7 Dead air"
+   ],
+   [
+    "cr/tease/poster-3",
+    "Teaser poster \u00b7 The kitchen radio"
+   ],
+   [
+    "cr/tease/poster-4",
+    "Teaser poster \u00b7 The red light"
+   ]
+  ],
+  "posts": [
+   [
+    "cr/tease/post-1",
+    "Social promo \u00b7 A radio in every room"
+   ],
+   [
+    "cr/tease/post-2",
+    "Social promo \u00b7 The President is cut off"
+   ],
+   [
+    "cr/tease/post-3",
+    "Social promo \u00b7 The kitchen radio"
+   ],
+   [
+    "cr/tease/post-4",
+    "Social promo \u00b7 The red light"
+   ],
+   [
+    "cr/tease/post-5",
+    "Social promo \u00b7 Two marks on the dial"
+   ],
+   [
+    "cr/tease/post-6",
+    "Social promo \u00b7 What the silence means"
+   ]
+  ],
+  "iw": [
+   [
+    "cr/tease/iw-1",
+    "KWHV newspaper ad 1962"
+   ],
+   [
+    "cr/tease/iw-2",
+    "KWHV radio card"
+   ],
+   [
+    "cr/tease/iw-3",
+    "KWHV transmitter log"
+   ],
+   [
+    "cr/tease/iw-4",
+    "Repair tag"
+   ]
+  ],
+  "chars": [
+   [
+    "cr/reveal/char-1",
+    "Character poster \u00b7 Rick Dawson"
+   ],
+   [
+    "cr/reveal/char-2",
+    "Character poster \u00b7 Calvin Weathers"
+   ],
+   [
+    "cr/reveal/char-3",
+    "Character poster \u00b7 Paulie Doyle"
+   ],
+   [
+    "cr/reveal/char-4",
+    "Character poster \u00b7 Kenji Nakamura"
+   ],
+   [
+    "cr/reveal/char-5",
+    "Character poster \u00b7 Harold Bennett"
+   ],
+   [
+    "cr/reveal/char-6",
+    "Character poster \u00b7 Anna Weathers"
+   ],
+   [
+    "cr/reveal/char-7",
+    "Character poster \u00b7 Doug Whitman"
+   ],
+   [
+    "cr/reveal/char-8",
+    "Character poster \u00b7 Hector Morales"
+   ]
+  ],
+  "swipe": [
+   [
+    "cr/reveal/swipe-1",
+    "Swipe to tune \u00b7 1 of 7"
+   ],
+   [
+    "cr/reveal/swipe-2",
+    "Swipe to tune \u00b7 2 of 7"
+   ],
+   [
+    "cr/reveal/swipe-3",
+    "Swipe to tune \u00b7 3 of 7"
+   ],
+   [
+    "cr/reveal/swipe-4",
+    "Swipe to tune \u00b7 4 of 7"
+   ],
+   [
+    "cr/reveal/swipe-5",
+    "Swipe to tune \u00b7 5 of 7"
+   ],
+   [
+    "cr/reveal/swipe-6",
+    "Swipe to tune \u00b7 6 of 7"
+   ],
+   [
+    "cr/reveal/swipe-7",
+    "Swipe to tune \u00b7 7 of 7"
+   ]
+  ],
+  "reveal": [
+   [
+    "cr/reveal/r-02",
+    "Website \u00b7 Logline"
+   ],
+   [
+    "cr/reveal/r-03",
+    "Website \u00b7 Teaser player"
+   ],
+   [
+    "cr/reveal/r-04",
+    "Website \u00b7 Tune in"
+   ],
+   [
+    "cr/reveal/r-05",
+    "Website \u00b7 Story"
+   ],
+   [
+    "cr/reveal/r-06",
+    "Website \u00b7 Dead air"
+   ],
+   [
+    "cr/reveal/r-07",
+    "Website \u00b7 Cast"
+   ],
+   [
+    "cr/reveal/r-08",
+    "Website \u00b7 The real CONELRAD"
+   ],
+   [
+    "cr/reveal/r-09",
+    "Website \u00b7 From the film"
+   ],
+   [
+    "cr/reveal/r-10",
+    "Website \u00b7 Updates"
+   ]
+  ],
+  "bill": [
+   [
+    "cr/release/bill-1",
+    "Billboard \u00b7 Dead air"
+   ],
+   [
+    "cr/release/bill-2",
+    "Billboard \u00b7 The red light"
+   ],
+   [
+    "cr/release/bill-3",
+    "Billboard \u00b7 Somebody has to fix it"
+   ]
+  ],
+  "days": [
+   [
+    "cr/release/day-01",
+    "Thirteen days \u00b7 Day 01 \u00b7 October 16"
+   ],
+   [
+    "cr/release/day-02",
+    "Thirteen days \u00b7 Day 02 \u00b7 October 17"
+   ],
+   [
+    "cr/release/day-03",
+    "Thirteen days \u00b7 Day 03 \u00b7 October 18"
+   ],
+   [
+    "cr/release/day-04",
+    "Thirteen days \u00b7 Day 04 \u00b7 October 19"
+   ],
+   [
+    "cr/release/day-05",
+    "Thirteen days \u00b7 Day 05 \u00b7 October 20"
+   ],
+   [
+    "cr/release/day-06",
+    "Thirteen days \u00b7 Day 06 \u00b7 October 21"
+   ],
+   [
+    "cr/release/day-07",
+    "Thirteen days \u00b7 Day 07 \u00b7 October 22"
+   ],
+   [
+    "cr/release/day-08",
+    "Thirteen days \u00b7 Day 08 \u00b7 October 23"
+   ],
+   [
+    "cr/release/day-09",
+    "Thirteen days \u00b7 Day 09 \u00b7 October 24"
+   ],
+   [
+    "cr/release/day-10",
+    "Thirteen days \u00b7 Day 10 \u00b7 October 25"
+   ],
+   [
+    "cr/release/day-11",
+    "Thirteen days \u00b7 Day 11 \u00b7 October 26"
+   ],
+   [
+    "cr/release/day-12",
+    "Thirteen days \u00b7 Day 12 \u00b7 October 27"
+   ],
+   [
+    "cr/release/day-13",
+    "Thirteen days \u00b7 Day 13 \u00b7 October 28"
+   ]
+  ]
  }
 }

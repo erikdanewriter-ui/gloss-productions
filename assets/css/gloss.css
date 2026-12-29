@@ -321,6 +321,22 @@ a.next:hover .link{color:var(--accent)}
 .next .ph img{width:100%;height:100%;object-fit:cover}
 @media(max-width:760px){.next{grid-template-columns:minmax(0,1fr)}}
 
+/* Audio spot and animated banners */
+.audio{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(20px,4vw,64px);align-items:center;margin-top:clamp(48px,6vw,88px);padding:28px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.audio .sub{margin-top:8px}
+.audio audio{width:100%;color-scheme:dark}
+@media(max-width:760px){.audio{grid-template-columns:minmax(0,1fr)}}
+.gifs{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);gap:clamp(16px,2.4vw,40px);align-items:start}
+.gifs .gcol{display:flex;flex-direction:column;gap:clamp(16px,2vw,28px);align-items:flex-start}
+.gifs .gcol.tall{align-items:stretch}
+.gifs .gcol.tall img{width:100%}
+@media(max-width:760px){.gifs{grid-template-columns:minmax(0,1fr)}.gifs .gcol.tall img{width:auto}}
+.gifs figure{margin:0;max-width:100%}
+.gifs img{max-width:100%;height:auto}
+.gifs figcaption{margin-top:8px}
+.paper.four .iw{width:min(22%,300px)}
+@media(max-width:760px){.paper.four .iw{width:46%}}
+
 /* ---------- Page intro (inner pages) ---------- */
 .intro{padding:calc(var(--hdr) + clamp(72px,10vw,160px)) 0 clamp(64px,8vw,120px)}
 .intro .lead{margin-top:30px}
